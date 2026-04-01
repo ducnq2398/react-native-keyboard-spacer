@@ -4,23 +4,17 @@ Plug and play iOS react-native keyboard spacer viewPlug and play iOS react-nativ
 
 ## Installation
 
-
 ```sh
 npm install @ducnq2398/react-native-keyboard-spacer
 ```
 
-
 ## Usage
 
-
 ```js
-import { multiply } from '@ducnq2398/react-native-keyboard-spacer';
+import { KeyboardSpacer } from '@ducnq2398/react-native-keyboard-spacer';
 
 // ...
-
-const result = multiply(3, 7);
 ```
-
 
 ## Contributing
 

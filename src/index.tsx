@@ -1,5 +1,3 @@
-import ReactNativeKeyboardSpacer from './NativeReactNativeKeyboardSpacer';
+import KeyboardSpacer from './KeyboardSpacer';
 
-export function multiply(a: number, b: number): number {
-  return ReactNativeKeyboardSpacer.multiply(a, b);
-}
+export { KeyboardSpacer };
